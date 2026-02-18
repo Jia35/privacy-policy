@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,12 +15,14 @@
             padding: 20px;
             background-color: #f9f9f9;
         }
+
         .container {
             background-color: #fff;
             padding: 40px;
             border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         }
+
         h1 {
             color: #2c3e50;
             text-align: center;
@@ -27,28 +30,34 @@
             border-bottom: 2px solid #eee;
             padding-bottom: 10px;
         }
+
         h2 {
             color: #34495e;
             margin-top: 30px;
             margin-bottom: 15px;
             font-size: 1.5em;
         }
+
         h3 {
             color: #555;
             font-size: 1.2em;
             margin-top: 20px;
         }
+
         p {
             margin-bottom: 15px;
             text-align: justify;
         }
+
         ul {
             margin-bottom: 15px;
             padding-left: 20px;
         }
+
         li {
             margin-bottom: 5px;
         }
+
         .highlight {
             background-color: #f0f8ff;
             padding: 15px;
@@ -56,10 +65,12 @@
             margin: 15px 0;
             font-weight: 500;
         }
+
         .contact-email {
             font-weight: bold;
             color: #3498db;
         }
+
         footer {
             text-align: center;
             margin-top: 40px;
@@ -68,100 +79,104 @@
         }
     </style>
 </head>
+
 <body>
 
-<div class="container">
-    <h1>隱私權政策</h1>
-    <p>生效日期：2026年2月18日</p>
+    <div class="container">
+        <h1>隱私權政策</h1>
+        <p>生效日期：2026年2月18日</p>
 
-    <section>
-        <h2>1. 引言</h2>
-        <p>歡迎使用「Notification Recorder」（以下簡稱「本應用程式」）。本應用程式致力於保護您的隱私權。本隱私權政策旨在說明我們如何收集、使用、儲存及保護您的資訊。</p>
-        <div class="highlight">
-            我們非常重視您的數據隱私，因此特別設計了以「本地儲存」為核心架構的應用程式。除了匿名的使用數據外，您的通知內容完全儲存在您的裝置上，我們無法存取。
-        </div>
-    </section>
+        <section>
+            <h2>1. 引言</h2>
+            <p>歡迎使用「Notification Recorder」（以下簡稱「本應用程式」）。本應用程式致力於保護您的隱私權。本隱私權政策旨在說明我們如何收集、使用、儲存及保護您的資訊。</p>
+            <div class="highlight">
+                我們非常重視您的數據隱私，因此特別設計了以「本地儲存」為核心架構的應用程式。除了匿名的使用數據外，您的通知內容完全儲存在您的裝置上，我們無法存取。
+            </div>
+        </section>
 
-    <section>
-        <h2>2. 我們收集的資訊</h2>
-        
-        <h3>2.1 通知內容 (Notification Content)</h3>
-        <p>為了提供通知記錄與備份功能，本應用程式需要讀取您的裝置通知。我們處理的資訊可能包括：</p>
-        <ul>
-            <li>通知標題（例如：聯絡人名稱）</li>
-            <li>通知內文（例如：訊息內容）</li>
-            <li>通知時間戳記</li>
-            <li>通知中包含的圖片或貼圖連結</li>
-        </ul>
-        <p><strong>重要聲明：</strong>所有上述通知內容均僅儲存於您裝置內部的本地資料庫（SQLite/MMKV）。我們<strong>不會</strong>將這些內容上傳至任何外部伺服器或雲端儲存空間。</p>
+        <section>
+            <h2>2. 我們收集的資訊</h2>
 
-        <h3>2.2 使用數據 (Usage Data)</h3>
-        <p>我們使用第三方服務 <strong>Google Firebase Analytics</strong> 來收集匿名的使用數據，以協助我們改善應用程式的穩定性與效能。這些數據包括：</p>
-        <ul>
-            <li>應用程式當機報告 (Crash Reports)</li>
-            <li>功能使用頻率與互動情形</li>
-            <li>裝置型號與作業系統版本</li>
-        </ul>
-        <p>這些數據均為去識別化的統計資料，不包含您的個人身分資訊或通知內容。</p>
-    </section>
+            <h3>2.1 通知內容 (Notification Content)</h3>
+            <p>為了提供通知記錄與備份功能，本應用程式需要讀取您的裝置通知。我們處理的資訊可能包括：</p>
+            <ul>
+                <li>通知標題（例如：聯絡人名稱）</li>
+                <li>通知內文（例如：訊息內容）</li>
+                <li>通知時間戳記</li>
+                <li>通知中包含的圖片或貼圖連結</li>
+            </ul>
+            <p><strong>重要聲明：</strong>所有上述通知內容均僅儲存於您裝置內部的本地資料庫（SQLite/MMKV）。我們<strong>不會</strong>將這些內容上傳至任何外部伺服器或雲端儲存空間。
+            </p>
 
-    <section>
-        <h2>3. 我們如何使用您的資訊</h2>
-        <p>我們收集的資訊將用於以下用途：</p>
-        <ul>
-            <li><strong>提供服務功能：</strong>將通知內容整理並顯示於應用程式內，供您瀏覽與搜尋歷史訊息。</li>
-            <li><strong>改善使用者體驗：</strong>根據當機報告修復程式錯誤，並依據使用數據優化介面設計。</li>
-            <li><strong>本地備份：</strong>將通知中的圖片或貼圖下載並儲存至您的裝置儲存空間，以便在原始連結失效後仍可查看。</li>
-        </ul>
-    </section>
+            <h3>2.2 使用數據 (Usage Data)</h3>
+            <p>我們使用第三方服務 <strong>Google Firebase Analytics</strong> 來收集匿名的使用數據，以協助我們改善應用程式的穩定性與效能。這些數據包括：</p>
+            <ul>
+                <li>應用程式當機報告 (Crash Reports)</li>
+                <li>功能使用頻率與互動情形</li>
+                <li>裝置型號與作業系統版本</li>
+            </ul>
+            <p>這些數據均為去識別化的統計資料，不包含您的個人身分資訊或通知內容。</p>
+        </section>
 
-    <section>
-        <h2>4. 權限使用說明</h2>
-        <p>本應用程式需要以下權限才能正常運作：</p>
-        <ul>
-            <li><strong>通知存取權限 (Notification Access)：</strong>這是核心權限，用於讀取系統通知以進行記錄。若未授權，應用程式將無法運作。</li>
-            <li><strong>網路權限 (Internet Access)：</strong>用於下載通知中的圖片/貼圖以進行本地備份，以及傳送匿名的 Firebase 分析數據。</li>
-            <li><strong>儲存空間/相簿權限 (Storage)：</strong>(Android 13 以下) 用於將下載的圖片儲存至您的裝置外部儲存空間。</li>
-            <li><strong>震動權限 (Vibrate)：</strong>用於在操作應用程式時提供觸覺回饋。</li>
-        </ul>
-    </section>
+        <section>
+            <h2>3. 我們如何使用您的資訊</h2>
+            <p>我們收集的資訊將用於以下用途：</p>
+            <ul>
+                <li><strong>提供服務功能：</strong>將通知內容整理並顯示於應用程式內，供您瀏覽與搜尋歷史訊息。</li>
+                <li><strong>改善使用者體驗：</strong>根據當機報告修復程式錯誤，並依據使用數據優化介面設計。</li>
+                <li><strong>本地備份：</strong>將通知中的圖片或貼圖下載並儲存至您的裝置儲存空間，以便在原始連結失效後仍可查看。</li>
+            </ul>
+        </section>
 
-    <section>
-        <h2>5. 第三方服務提供者</h2>
-        <p>本應用程式使用以下第三方服務，這些服務可能會根據其隱私權政策收集資訊：</p>
-        <ul>
-            <li><strong>Google Firebase：</strong>用於分析與應用程式基礎建設。
-                <br>請參閱：<a href="https://policies.google.com/privacy" target="_blank">Google 隱私權政策</a>
-            </li>
-        </ul>
-    </section>
+        <section>
+            <h2>4. 權限使用說明</h2>
+            <p>本應用程式需要以下權限才能正常運作：</p>
+            <ul>
+                <li><strong>通知存取權限 (Notification Access)：</strong>這是核心權限，用於讀取系統通知以進行記錄。若未授權，應用程式將無法運作。</li>
+                <li><strong>網路權限 (Internet Access)：</strong>用於下載通知中的圖片/貼圖以進行本地備份，以及傳送匿名的 Firebase 分析數據。</li>
+                <li><strong>儲存空間/相簿權限 (Storage)：</strong>(Android 13 以下) 用於將下載的圖片儲存至您的裝置外部儲存空間。</li>
+                <li><strong>震動權限 (Vibrate)：</strong>用於在操作應用程式時提供觸覺回饋。</li>
+            </ul>
+        </section>
 
-    <section>
-        <h2>6. 資料儲存與安全</h2>
-        <p>您的個人資料（通知內容）完全儲存於您的行動裝置中。我們採取合理的技術措施（如使用 SQLite 資料庫與應用程式沙盒機制）來保護您的資料安全。</p>
-        <p>然而，請注意，沒有任何電子儲存方法或網際網路傳輸方法是 100% 安全的。雖然我們努力保護您的資料，但無法保證絕對的安全。建議您妥善保管您的裝置，並避免安裝來源不明的惡意軟體。</p>
-    </section>
+        <section>
+            <h2>5. 第三方服務提供者</h2>
+            <p>本應用程式僅使用以下第三方服務來協助我們分析應用程式的使用情形，以改善服務品質：</p>
+            <ul>
+                <li><strong>Google Analytics for Firebase：</strong>用於收集匿名的使用數據（如：應用程式當機報告、功能使用頻率）。我們不會使用 Google Firebase
+                    的其他服務（如：資料庫、驗證等）來儲存您的個人資料。
+                    <br>請參閱：<a href="https://policies.google.com/privacy" target="_blank">Google 隱私權政策</a>
+                </li>
+            </ul>
+        </section>
 
-    <section>
-        <h2>7. 兒童隱私</h2>
-        <p>本應用程式不適用於 13 歲以下的兒童。我們不會故意收集 13 歲以下兒童的個人識別資訊。如果您發現自已的孩子在未經您同意的情況下向我們提供了資訊，請與我們聯繫。</p>
-    </section>
+        <section>
+            <h2>6. 資料儲存與安全</h2>
+            <p>您的個人資料（通知內容）完全儲存於您的行動裝置中。我們採取合理的技術措施（如使用 SQLite 資料庫與應用程式沙盒機制）來保護您的資料安全。</p>
+            <p>然而，請注意，沒有任何電子儲存方法或網際網路傳輸方法是 100% 安全的。雖然我們努力保護您的資料，但無法保證絕對的安全。建議您妥善保管您的裝置，並避免安裝來源不明的惡意軟體。</p>
+        </section>
 
-    <section>
-        <h2>8. 隱私權政策的變更</h2>
-        <p>我們可能會不時更新本隱私權政策。建議您定期查看本頁面以獲取任何變更。本隱私權政策以最新發布的版本為準。</p>
-    </section>
+        <section>
+            <h2>7. 兒童隱私</h2>
+            <p>本應用程式不適用於 13 歲以下的兒童。我們不會故意收集 13 歲以下兒童的個人識別資訊。如果您發現自已的孩子在未經您同意的情況下向我們提供了資訊，請與我們聯繫。</p>
+        </section>
 
-    <section>
-        <h2>9. 聯絡我們</h2>
-        <p>如果您對本隱私權政策有任何疑問或建議，請透過以下方式與我們聯繫：</p>
-        <p>電子郵件：<span class="contact-email">jia@jiatool.com</span></p>
-    </section>
-</div>
+        <section>
+            <h2>8. 隱私權政策的變更</h2>
+            <p>我們可能會不時更新本隱私權政策。建議您定期查看本頁面以獲取任何變更。本隱私權政策以最新發布的版本為準。</p>
+        </section>
 
-<footer>
-    &copy; 2026 Notification Recorder. All rights reserved.
-</footer>
+        <section>
+            <h2>9. 聯絡我們</h2>
+            <p>如果您對本隱私權政策有任何疑問或建議，請透過以下方式與我們聯繫：</p>
+            <p>電子郵件：<span class="contact-email">jia@jiatool.com</span></p>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 Notification Recorder. All rights reserved.
+    </footer>
 
 </body>
+
 </html>
