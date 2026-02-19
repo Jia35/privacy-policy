@@ -10,7 +10,7 @@
             font-family: "Helvetica Neue", Helvetica, Arial, "Microsoft JhengHei", sans-serif;
             line-height: 1.6;
             color: #333;
-            max-width: 800px;
+            max-width: 900px;
             margin: 0 auto;
             padding: 20px;
             background-color: #f9f9f9;
@@ -116,6 +116,13 @@
                 <li>裝置型號與作業系統版本</li>
             </ul>
             <p>這些數據均為去識別化的統計資料，不包含您的個人身分資訊或通知內容。</p>
+
+            <h3>2.3 生物辨識資料 (Biometric Data)</h3>
+            <p>若您開啟「App 鎖定」功能，本應用程式將使用您裝置的生物辨識硬體（如指紋或臉部辨識）來驗證身分。</p>
+            <ul>
+                <li>不收集聲明：所有的生物辨識驗證過程皆完全由您的裝置作業系統（Android System）執行。本應用程式無法存取、收集或儲存您的任何生物辨識特徵（如指紋影像或臉部幾何特徵）。</li>
+                <li>資料使用：我們僅接收系統回傳的「驗證成功」或「驗證失敗」訊號，用於執行應用程式解鎖。</li>
+            </ul>
         </section>
 
         <section>
@@ -134,7 +141,7 @@
             <ul>
                 <li><strong>通知存取權限 (Notification Access)：</strong>這是核心權限，用於讀取系統通知以進行記錄。若未授權，應用程式將無法運作。</li>
                 <li><strong>網路權限 (Internet Access)：</strong>用於下載通知中的圖片/貼圖以進行本地備份，以及傳送匿名的 Firebase 分析數據。</li>
-                <li><strong>儲存空間/相簿權限 (Storage)：</strong>(Android 13 以下) 用於將下載的圖片儲存至您的裝置外部儲存空間。</li>
+                <li><strong>生物辨識權限 (Biometric Hardware)：</strong>用於在使用者的授權下，透過裝置內建的安全機制解鎖應用程式。</li>
                 <li><strong>震動權限 (Vibrate)：</strong>用於在操作應用程式時提供觸覺回饋。</li>
             </ul>
         </section>
